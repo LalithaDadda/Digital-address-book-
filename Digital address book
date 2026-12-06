@@ -1,0 +1,17 @@
+
+using Microsoft.EntityFrameworkCore;
+using DigitalAddressBook.Models;
+
+namespace DigitalAddressBook.Data
+{
+    public class AddressBookContext : DbContext
+    {
+        public AddressBookContext(
+            DbContextOptions<AddressBookContext> options)
+            : base(options)
+        {
+        }
+
+        public DbSet<Contact> Contacts { get; set; }
+    }
+}
